@@ -1,2 +1,2 @@
 # Family Trivia
-Offline-first family trivia PWA. No API keys, advertisements or accounts.
+Offline-first family game. No API keys, dependencies, ads or accounts. Enable GitHub Pages from main / root in Settings → Pages. Open the published URL once online, wait for Offline ready, then install from the browser menu. Speech is optional and depends on local browser voices. Question packs are versioned by questions/index.json; update checks validate every pack before replacing local data. Browser storage can be cleared by the OS/user. Starter question bank is intentionally small; expansion and device testing remain pending.
