@@ -1,0 +1,130 @@
+[
+  {
+    "id": "v2-history-1",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Who was the first president of the United States?",
+    "answer": "George Washington"
+  },
+  {
+    "id": "v2-history-2",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which country gave the Statue of Liberty to the United States?",
+    "answer": "France"
+  },
+  {
+    "id": "v2-history-3",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "What was the war fought between Union and Confederate states called?",
+    "answer": "American Civil War"
+  },
+  {
+    "id": "v2-history-4",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which American president appears on the penny?",
+    "answer": "Abraham Lincoln"
+  },
+  {
+    "id": "v2-history-5",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "What is the name of the document adopted on July 4, 1776?",
+    "answer": "Declaration of Independence"
+  },
+  {
+    "id": "v2-history-6",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which ancient civilization built the pyramids at Giza?",
+    "answer": "Ancient Egyptians"
+  },
+  {
+    "id": "v2-history-7",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which ancient empire built the Colosseum?",
+    "answer": "Roman Empire"
+  },
+  {
+    "id": "v2-history-8",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "In which country did the ancient Olympic Games originate?",
+    "answer": "Greece"
+  },
+  {
+    "id": "v2-history-9",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which city was divided by a wall until 1989?",
+    "answer": "Berlin"
+  },
+  {
+    "id": "v2-history-10",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which famous passenger ship sank on its maiden voyage in 1912?",
+    "answer": "Titanic"
+  },
+  {
+    "id": "v2-history-11",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What civilization built Machu Picchu?",
+    "answer": "Inca"
+  },
+  {
+    "id": "v2-history-12",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What was the name of the first artificial satellite launched into orbit?",
+    "answer": "Sputnik 1"
+  },
+  {
+    "id": "v2-history-13",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What is the name of the historic wall that stretches across northern China?",
+    "answer": "Great Wall of China"
+  },
+  {
+    "id": "v2-history-14",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Who is famous for his printing press using movable metal type in Europe?",
+    "answer": "Johannes Gutenberg"
+  },
+  {
+    "id": "v2-history-15",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which brothers are celebrated for their first successful powered airplane flight in 1903?",
+    "answer": "Wright brothers"
+  },
+  {
+    "id": "v2-history-16",
+    "category": "history",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which state was the first to ratify the US Constitution?",
+    "answer": "Delaware"
+  }
+]
