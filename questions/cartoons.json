@@ -216,70 +216,6 @@
     "answer": "Gwen"
   },
   {
-    "id": "v2-cartoons-28",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Avatar",
-    "question": "What kind of animal is Appa?",
-    "answer": "Flying bison"
-  },
-  {
-    "id": "v2-cartoons-29",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Avatar",
-    "question": "What is Aang's winged lemur named?",
-    "answer": "Momo"
-  },
-  {
-    "id": "v2-cartoons-30",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Avatar",
-    "question": "Who teaches Aang earthbending?",
-    "answer": "Toph"
-  },
-  {
-    "id": "v2-cartoons-31",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Teen Titans",
-    "question": "Which Titan can turn into animals?",
-    "answer": "Beast Boy"
-  },
-  {
-    "id": "v2-cartoons-32",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Teen Titans",
-    "question": "Which Titan comes from Tamaran?",
-    "answer": "Starfire"
-  },
-  {
-    "id": "v2-cartoons-33",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Phineas and Ferb",
-    "question": "What animal is Perry?",
-    "answer": "Platypus"
-  },
-  {
-    "id": "v2-cartoons-34",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Phineas and Ferb",
-    "question": "Who is Phineas and Ferb's sister?",
-    "answer": "Candace"
-  },
-  {
-    "id": "v2-cartoons-35",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Phineas and Ferb",
-    "question": "What is Perry's secret agent designation?",
-    "answer": "Agent P"
-  },
-  {
     "id": "v2-cartoons-38",
     "category": "cartoons",
     "audience": "kids",
@@ -304,52 +240,12 @@
     "answer": "Marshall"
   },
   {
-    "id": "v2-cartoons-43",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Adventure Time",
-    "question": "Who rules the Candy Kingdom?",
-    "answer": "Princess Bubblegum"
-  },
-  {
-    "id": "v2-cartoons-44",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Adventure Time",
-    "question": "What is the name of the vampire queen?",
-    "answer": "Marceline"
-  },
-  {
-    "id": "v2-cartoons-45",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Steven Universe",
-    "question": "Which Crystal Gem uses gauntlets?",
-    "answer": "Garnet"
-  },
-  {
-    "id": "v2-cartoons-46",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Big City Greens",
-    "question": "What is Cricket's sister's name?",
-    "answer": "Tilly"
-  },
-  {
     "id": "v2-cartoons-47",
     "category": "cartoons",
     "audience": "kids",
     "subcategory": "Wild Kratts",
     "question": "What do the brothers wear to gain animal abilities?",
     "answer": "Creature Power Suits"
-  },
-  {
-    "id": "v2-cartoons-48",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "The Loud House",
-    "question": "What is Lincoln Loud's little genius sister called?",
-    "answer": "Lisa"
   },
   {
     "id": "v2-cartoons-49",
@@ -403,7 +299,7 @@
     "id": "v2-cartoons-55",
     "category": "cartoons",
     "audience": "kids",
-    "subcategory": "Nintendo",
+    "subcategory": "Mario",
     "question": "Which star-shaped beings does Rosalina care for?",
     "answer": "Lumas"
   },
@@ -411,7 +307,7 @@
     "id": "v2-cartoons-56",
     "category": "cartoons",
     "audience": "kids",
-    "subcategory": "Nintendo",
+    "subcategory": "Mario",
     "question": "Which Mario enemy wears a white mask and a hood?",
     "answer": "Shy Guy"
   },
@@ -419,7 +315,7 @@
     "id": "v2-cartoons-57",
     "category": "cartoons",
     "audience": "kids",
-    "subcategory": "Nintendo",
+    "subcategory": "Mario",
     "question": "What is the skeletal version of a Koopa Troopa called?",
     "answer": "Dry Bones"
   },
@@ -427,8 +323,120 @@
     "id": "v2-cartoons-58",
     "category": "cartoons",
     "audience": "kids",
-    "subcategory": "Nintendo",
+    "subcategory": "Mario",
     "question": "Who is Donkey Kong's smaller companion with a red cap?",
     "answer": "Diddy Kong"
+  },
+  {
+    "id": "v4-cartoons-1",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What is the name of the ghost that covers its face when Mario looks at it?",
+    "answer": "Boo"
+  },
+  {
+    "id": "v4-cartoons-2",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "In Mario Kart, what item chases down the racer in first place?",
+    "answer": "Blue shell"
+  },
+  {
+    "id": "v4-cartoons-3",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "Which mushroom-headed character wears a pink vest and has pigtail-like spots?",
+    "answer": "Toadette"
+  },
+  {
+    "id": "v4-cartoons-4",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What item lets Mario throw fireballs in many classic games?",
+    "answer": "Fire Flower"
+  },
+  {
+    "id": "v4-cartoons-5",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "Which Koopa enemy flies on wings rather than just walking?",
+    "answer": "Paratroopa"
+  },
+  {
+    "id": "v4-cartoons-6",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What is the name of the little bomb-shaped Mario enemy with a wind-up key on its back?",
+    "answer": "Bob-omb"
+  },
+  {
+    "id": "v4-cartoons-7",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "Which villain often kidnaps Mario in the Luigi's Mansion series?",
+    "answer": "King Boo"
+  },
+  {
+    "id": "v4-cartoons-8",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What plant enemy usually emerges from a pipe with sharp teeth?",
+    "answer": "Piranha Plant"
+  },
+  {
+    "id": "v4-cartoons-9",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What is the name of the angry stone block that drops down on Mario?",
+    "answer": "Thwomp"
+  },
+  {
+    "id": "v4-cartoons-10",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "Which small enemy looks like a walking brown mushroom with eyebrows?",
+    "answer": "Goomba"
+  },
+  {
+    "id": "v4-cartoons-11",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What does Yoshi use to grab enemies from a distance?",
+    "answer": "His tongue"
+  },
+  {
+    "id": "v4-cartoons-12",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What kind of creature is Lakitu usually riding on?",
+    "answer": "A cloud"
+  },
+  {
+    "id": "v4-cartoons-13",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "Which character in the Super Mario games wears a crown and has a blue dress with star details?",
+    "answer": "Rosalina"
+  },
+  {
+    "id": "v4-cartoons-14",
+    "category": "cartoons",
+    "audience": "shared",
+    "subcategory": "Mario",
+    "question": "What is the name of the giant, black ball-shaped enemy attached to a chain?",
+    "answer": "Chain Chomp"
   }
 ]
