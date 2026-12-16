@@ -1,0 +1,146 @@
+[
+  {
+    "id": "v2-mystery-1",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Trick",
+    "question": "Which weighs more, a pound of feathers or a pound of bricks?",
+    "answer": "Neither"
+  },
+  {
+    "id": "v2-mystery-2",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Trick",
+    "question": "A farmer has 17 sheep. All but nine run away. How many are left?",
+    "answer": "Nine"
+  },
+  {
+    "id": "v2-mystery-3",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Trick",
+    "question": "How many animals of each kind did Moses take on the ark?",
+    "answer": "None"
+  },
+  {
+    "id": "v2-mystery-4",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Trick",
+    "question": "An electric train travels north. Which way does the smoke blow?",
+    "answer": "No smoke"
+  },
+  {
+    "id": "v2-mystery-5",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Trick",
+    "question": "Before Mount Everest was discovered, what was the highest mountain above sea level?",
+    "answer": "Mount Everest"
+  },
+  {
+    "id": "v2-mystery-6",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Trick",
+    "question": "You take two apples from a pile of three. How many apples do you have?",
+    "answer": "Two"
+  },
+  {
+    "id": "v2-mystery-7",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What has many keys but cannot open a lock?",
+    "answer": "Piano"
+  },
+  {
+    "id": "v2-mystery-8",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What can travel around the world while staying in a corner?",
+    "answer": "Stamp"
+  },
+  {
+    "id": "v2-mystery-9",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What has a neck but no head and can hold water?",
+    "answer": "Bottle"
+  },
+  {
+    "id": "v2-mystery-10",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What has a face and two hands but no arms or legs?",
+    "answer": "Clock"
+  },
+  {
+    "id": "v2-mystery-11",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What has teeth but cannot bite and is used for your hair?",
+    "answer": "Comb"
+  },
+  {
+    "id": "v2-mystery-12",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What has an eye but cannot see and is used for sewing?",
+    "answer": "Needle"
+  },
+  {
+    "id": "v2-mystery-13",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Riddles",
+    "question": "What has four legs but cannot walk and is used for eating dinner?",
+    "answer": "Table"
+  },
+  {
+    "id": "v2-mystery-14",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Random",
+    "question": "How many holes does a standard bowling ball have for fingers and thumb?",
+    "answer": "Three"
+  },
+  {
+    "id": "v2-mystery-15",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Random",
+    "question": "What is the name for a word spelled the same backward and forward?",
+    "answer": "Palindrome"
+  },
+  {
+    "id": "v2-mystery-16",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Random",
+    "question": "What does the Roman numeral X represent?",
+    "answer": "Ten"
+  },
+  {
+    "id": "v2-mystery-17",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Random",
+    "question": "How many squares are on a standard chessboard?",
+    "answer": "64"
+  },
+  {
+    "id": "v2-mystery-18",
+    "category": "mystery",
+    "audience": "shared",
+    "subcategory": "Random",
+    "question": "What is the name of the little dot above a lowercase i or j?",
+    "answer": "Tittle"
+  }
+]
