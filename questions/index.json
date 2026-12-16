@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "packs": [
     "starter.json",
     "cartoons.json",
@@ -11,6 +11,9 @@
     "animals.json",
     "general.json",
     "pop.json",
-    "mystery.json"
+    "mystery.json",
+    "movies.json",
+    "obscure.json",
+    "funfact.json"
   ]
 }
