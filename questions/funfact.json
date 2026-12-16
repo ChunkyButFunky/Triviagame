@@ -1,0 +1,175 @@
+[
+  {
+    "id": "v4-funfact-1",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "I am an Australian marsupial known for leaving cube-shaped poop behind. What am I?",
+    "answer": "Wombat",
+    "source": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/"
+  },
+  {
+    "id": "v4-funfact-2",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "I can eject some of my own internal organs as a defense and later regrow them. I live on the sea floor. What am I?",
+    "answer": "Sea cucumber",
+    "source": "https://oceanservice.noaa.gov/facts/seacuke.html"
+  },
+  {
+    "id": "v4-funfact-3",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "My claw snaps so quickly that it produces a tiny collapsing bubble and a powerful sound underwater. What am I?",
+    "answer": "Snapping shrimp",
+    "source": "https://sanctuaries.noaa.gov/news/dec21/oh-snap.html"
+  },
+  {
+    "id": "v4-funfact-4",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Space",
+    "question": "My average density is lower than liquid water, despite being a huge planet with rings. What planet am I?",
+    "answer": "Saturn",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  },
+  {
+    "id": "v4-funfact-5",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Space",
+    "question": "I take longer to rotate once than I take to orbit the Sun. I am the second planet from the Sun. What am I?",
+    "answer": "Venus",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  },
+  {
+    "id": "v4-funfact-6",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Space",
+    "question": "I am a blue-green planet that spins almost on my side. What am I?",
+    "answer": "Uranus",
+    "source": "https://science.nasa.gov/Uranus/facts/"
+  },
+  {
+    "id": "v4-funfact-7",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Inventions",
+    "question": "An engineer examined burrs sticking to clothing and a dog's fur, then developed me. I'm a type of fastener. What am I?",
+    "answer": "Velcro",
+    "source": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-came-up-with-the-idea-for-velcro/"
+  },
+  {
+    "id": "v4-funfact-8",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Inventions",
+    "question": "An engineer noticed candy in his pocket melted near a radar component. The discovery led to a kitchen appliance. What appliance?",
+    "answer": "Microwave oven",
+    "source": "https://blogs.loc.gov/inside_adams/2021/01/microwaves/"
+  },
+  {
+    "id": "v4-funfact-9",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Food",
+    "question": "Cutting me releases a chemical that irritates your eyes, even though you aren't sad. What am I?",
+    "answer": "Onion",
+    "source": "https://www.loc.gov/everyday-mysteries/categories/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+  },
+  {
+    "id": "v4-funfact-10",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Everyday things",
+    "question": "In 1943, most American versions of me were made of zinc-coated steel instead of copper to save copper for the war. What coin am I?",
+    "answer": "Penny",
+    "source": "https://www.usmint.gov/content/usmint/us/en/learn/history/historic-coin-production.html"
+  },
+  {
+    "id": "v4-funfact-11",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "I can push part of my stomach out through my mouth to digest prey outside my body. My arms usually form a star shape. What am I?",
+    "answer": "Sea star",
+    "source": "https://ocean.si.edu/ocean-life/invertebrates/sea-stars-urchins-and-relatives"
+  },
+  {
+    "id": "v4-funfact-12",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "I am an Arctic shark that can live for centuries, making me the longest-lived known vertebrate. What am I?",
+    "answer": "Greenland shark",
+    "source": "https://oceanservice.noaa.gov/facts/greenland-shark.html"
+  },
+  {
+    "id": "v4-funfact-13",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "My fingerprint patterns look surprisingly similar to humans', and I eat eucalyptus leaves. What am I?",
+    "answer": "Koala"
+  },
+  {
+    "id": "v4-funfact-14",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Everyday things",
+    "question": "I expand when I freeze, which is one reason I can burst pipes in winter. What am I?",
+    "answer": "Water"
+  },
+  {
+    "id": "v4-funfact-15",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Food",
+    "question": "I'm botanically a berry, I grow in bunches, and my peel is often yellow. What fruit am I?",
+    "answer": "Banana"
+  },
+  {
+    "id": "v4-funfact-16",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "My fur is actually translucent, despite appearing white, and my skin is black. I live in the Arctic. What am I?",
+    "answer": "Polar bear",
+    "source": "https://www.loc.gov/everyday-mysteries/"
+  },
+  {
+    "id": "v4-funfact-17",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "I am a bird whose pink coloration comes from pigments in the food I eat. What am I?",
+    "answer": "Flamingo"
+  },
+  {
+    "id": "v4-funfact-18",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Everyday things",
+    "question": "Each of my six faces contains dots, and on a standard version my opposite faces add to seven. What am I?",
+    "answer": "Dice"
+  },
+  {
+    "id": "v4-funfact-19",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Space",
+    "question": "I am a moon of Jupiter with an icy surface and strong evidence of an ocean beneath it. What am I?",
+    "answer": "Europa"
+  },
+  {
+    "id": "v4-funfact-20",
+    "category": "funfact",
+    "audience": "shared",
+    "subcategory": "Food",
+    "question": "My individual kernels have water inside; heat turns it to steam and allows me to burst into a fluffy snack. What am I?",
+    "answer": "Popcorn"
+  }
+]
