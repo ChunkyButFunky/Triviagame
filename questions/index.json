@@ -1,1 +1,16 @@
-{"version":1,"packs":["starter.json"]}
+{
+  "version": 2,
+  "packs": [
+    "starter.json",
+    "cartoons.json",
+    "games.json",
+    "music.json",
+    "tv.json",
+    "history.json",
+    "geography.json",
+    "animals.json",
+    "general.json",
+    "pop.json",
+    "mystery.json"
+  ]
+}
