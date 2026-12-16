@@ -1,0 +1,178 @@
+[
+  {
+    "id": "v2-animals-1",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "What is the largest land animal alive today?",
+    "answer": "African bush elephant"
+  },
+  {
+    "id": "v2-animals-2",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "What is the fastest land animal?",
+    "answer": "Cheetah"
+  },
+  {
+    "id": "v2-animals-3",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "What is a group of lions called?",
+    "answer": "Pride"
+  },
+  {
+    "id": "v2-animals-4",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "What is a baby kangaroo called?",
+    "answer": "Joey"
+  },
+  {
+    "id": "v2-animals-5",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "Which mammal lays eggs and has a duck-like bill?",
+    "answer": "Platypus"
+  },
+  {
+    "id": "v2-animals-6",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "What animal builds dams out of branches?",
+    "answer": "Beaver"
+  },
+  {
+    "id": "v2-animals-7",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Mammals",
+    "question": "What bear has black skin under its white-looking fur?",
+    "answer": "Polar bear"
+  },
+  {
+    "id": "v2-animals-8",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Ocean",
+    "question": "Which animal has three hearts and eight arms?",
+    "answer": "Octopus"
+  },
+  {
+    "id": "v2-animals-9",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Ocean",
+    "question": "What is the largest animal alive today?",
+    "answer": "Blue whale"
+  },
+  {
+    "id": "v2-animals-10",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Ocean",
+    "question": "What kind of animal is an orca?",
+    "answer": "Dolphin"
+  },
+  {
+    "id": "v2-animals-11",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Ocean",
+    "question": "Which animal has a long spiral tusk?",
+    "answer": "Narwhal"
+  },
+  {
+    "id": "v2-animals-12",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Ocean",
+    "question": "What kind of animal has five arms and can regenerate lost limbs?",
+    "answer": "Sea star"
+  },
+  {
+    "id": "v2-animals-13",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Birds",
+    "question": "What is the largest living bird?",
+    "answer": "Ostrich"
+  },
+  {
+    "id": "v2-animals-14",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Birds",
+    "question": "Which bird can fly backward?",
+    "answer": "Hummingbird"
+  },
+  {
+    "id": "v2-animals-15",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Birds",
+    "question": "What bird is famously associated with delivering babies?",
+    "answer": "Stork"
+  },
+  {
+    "id": "v2-animals-16",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Reptiles and amphibians",
+    "question": "What type of animal is an axolotl?",
+    "answer": "Salamander"
+  },
+  {
+    "id": "v2-animals-17",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Reptiles and amphibians",
+    "question": "Which reptile has a tongue that can be longer than its body?",
+    "answer": "Chameleon"
+  },
+  {
+    "id": "v2-animals-18",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Reptiles and amphibians",
+    "question": "What is the largest living reptile?",
+    "answer": "Saltwater crocodile"
+  },
+  {
+    "id": "v2-animals-19",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Invertebrates",
+    "question": "How many legs does a spider have?",
+    "answer": "Eight"
+  },
+  {
+    "id": "v2-animals-20",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Invertebrates",
+    "question": "Which insect communicates food locations with a waggle dance?",
+    "answer": "Honeybee"
+  },
+  {
+    "id": "v2-animals-21",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Invertebrates",
+    "question": "What does a caterpillar become after metamorphosis?",
+    "answer": "Butterfly or moth"
+  },
+  {
+    "id": "v2-animals-22",
+    "category": "animals",
+    "audience": "shared",
+    "subcategory": "Invertebrates",
+    "question": "What is the hard outer covering of a crab called?",
+    "answer": "Exoskeleton"
+  }
+]
