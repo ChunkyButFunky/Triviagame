@@ -1,0 +1,162 @@
+[
+  {
+    "id": "v4-obscure-1",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Words",
+    "question": "What is the name for a word that means the opposite of another word?",
+    "answer": "Antonym"
+  },
+  {
+    "id": "v4-obscure-2",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Words",
+    "question": "What is the name for the study of the origin and history of words?",
+    "answer": "Etymology"
+  },
+  {
+    "id": "v4-obscure-3",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Words",
+    "question": "What do you call a word formed from the first letters of other words and pronounced as a word, like NASA?",
+    "answer": "Acronym"
+  },
+  {
+    "id": "v4-obscure-4",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Science",
+    "question": "What is the name for the process in which a solid turns directly into a gas?",
+    "answer": "Sublimation"
+  },
+  {
+    "id": "v4-obscure-5",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Science",
+    "question": "What is the only metal that is liquid at ordinary room temperature?",
+    "answer": "Mercury"
+  },
+  {
+    "id": "v4-obscure-6",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Science",
+    "question": "What mineral is used as the softest reference on the Mohs hardness scale?",
+    "answer": "Talc"
+  },
+  {
+    "id": "v4-obscure-7",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Science",
+    "question": "What is the name for light produced by living creatures such as fireflies?",
+    "answer": "Bioluminescence"
+  },
+  {
+    "id": "v4-obscure-8",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "What is a group of crows traditionally called?",
+    "answer": "Murder"
+  },
+  {
+    "id": "v4-obscure-9",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "What is the name for an animal that is active mainly around twilight?",
+    "answer": "Crepuscular"
+  },
+  {
+    "id": "v4-obscure-10",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Animals",
+    "question": "What is the technical term for the shedding of an insect's old outer covering?",
+    "answer": "Molting"
+  },
+  {
+    "id": "v4-obscure-11",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Geography",
+    "question": "Which country is entirely surrounded by the city of Rome?",
+    "answer": "Vatican City"
+  },
+  {
+    "id": "v4-obscure-12",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Geography",
+    "question": "What is the largest island in the Mediterranean Sea?",
+    "answer": "Sicily"
+  },
+  {
+    "id": "v4-obscure-13",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Geography",
+    "question": "Which country contains the ancient city of Petra?",
+    "answer": "Jordan"
+  },
+  {
+    "id": "v4-obscure-14",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Everyday things",
+    "question": "What is the name for the small metal or plastic tip on a shoelace?",
+    "answer": "Aglet"
+  },
+  {
+    "id": "v4-obscure-15",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Everyday things",
+    "question": "What is the name of the raised dots used in a reading and writing system for blind people?",
+    "answer": "Braille"
+  },
+  {
+    "id": "v4-obscure-16",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "History",
+    "question": "Which ancient civilization developed cuneiform writing in Mesopotamia?",
+    "answer": "Sumerians"
+  },
+  {
+    "id": "v4-obscure-17",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "History",
+    "question": "Which writing system used pictures and symbols in ancient Egypt?",
+    "answer": "Hieroglyphs"
+  },
+  {
+    "id": "v4-obscure-18",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Science",
+    "question": "What is the name for the boundary around a black hole beyond which light cannot escape?",
+    "answer": "Event horizon"
+  },
+  {
+    "id": "v4-obscure-19",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Words",
+    "question": "What is the name for a word that imitates a sound, such as buzz or hiss?",
+    "answer": "Onomatopoeia"
+  },
+  {
+    "id": "v4-obscure-20",
+    "category": "obscure",
+    "audience": "shared",
+    "subcategory": "Geography",
+    "question": "What is the name of the narrow waterway separating Spain from Morocco?",
+    "answer": "Strait of Gibraltar"
+  }
+]
