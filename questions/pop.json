@@ -1,0 +1,130 @@
+[
+  {
+    "id": "v2-pop-1",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What collectible plush toys had heart-shaped tags?",
+    "answer": "Beanie Babies"
+  },
+  {
+    "id": "v2-pop-2",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What video rental chain was known for its blue and yellow logo?",
+    "answer": "Blockbuster"
+  },
+  {
+    "id": "v2-pop-3",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What handheld music player did Apple introduce in 2001?",
+    "answer": "iPod"
+  },
+  {
+    "id": "v2-pop-4",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What toy consisted of a spring that could walk down stairs?",
+    "answer": "Slinky"
+  },
+  {
+    "id": "v2-pop-5",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What toys were small collectible discs often flipped with a slammer?",
+    "answer": "Pogs"
+  },
+  {
+    "id": "v2-pop-6",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What toy line featured fuzzy creatures that spoke their own language?",
+    "answer": "Furby"
+  },
+  {
+    "id": "v2-pop-7",
+    "category": "pop",
+    "audience": "adults",
+    "subcategory": "Nostalgia",
+    "question": "What was the Microsoft paper clip assistant named?",
+    "answer": "Clippy"
+  },
+  {
+    "id": "v2-pop-8",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "What spinning battle-top toy franchise became popular in the 2000s?",
+    "answer": "Beyblade"
+  },
+  {
+    "id": "v2-pop-9",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "What collectible toy monsters fold into spheres and pop open on special cards?",
+    "answer": "Bakugan"
+  },
+  {
+    "id": "v2-pop-10",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "What drawing toy uses two white knobs to move a stylus?",
+    "answer": "Etch A Sketch"
+  },
+  {
+    "id": "v2-pop-11",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "What miniature skateboard brand is played with fingers?",
+    "answer": "Tech Deck"
+  },
+  {
+    "id": "v2-pop-12",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "What colorful puzzle cube has six faces and rotating layers?",
+    "answer": "Rubik's Cube"
+  },
+  {
+    "id": "v2-pop-13",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "Which construction toy brand is famous for its interlocking bricks?",
+    "answer": "LEGO"
+  },
+  {
+    "id": "v2-pop-14",
+    "category": "pop",
+    "audience": "shared",
+    "subcategory": "Toys",
+    "question": "What brand makes many of the foam dart blasters kids play with?",
+    "answer": "Nerf"
+  },
+  {
+    "id": "v2-pop-15",
+    "category": "pop",
+    "audience": "kids",
+    "subcategory": "Games and Trends",
+    "question": "What toy brand makes plush characters with round squishy bodies?",
+    "answer": "Squishmallows"
+  },
+  {
+    "id": "v2-pop-16",
+    "category": "pop",
+    "audience": "kids",
+    "subcategory": "Games and Trends",
+    "question": "What collectible toy brand features tiny dolls hidden inside surprise balls?",
+    "answer": "L.O.L. Surprise!"
+  }
+]
