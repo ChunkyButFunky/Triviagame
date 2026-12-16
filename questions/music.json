@@ -1,0 +1,258 @@
+[
+  {
+    "id": "v2-music-1",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rock",
+    "question": "Which band released Smells Like Teen Spirit?",
+    "answer": "Nirvana"
+  },
+  {
+    "id": "v2-music-2",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rock",
+    "question": "Which band featured Eddie Vedder as its singer?",
+    "answer": "Pearl Jam"
+  },
+  {
+    "id": "v2-music-3",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rock",
+    "question": "Which band released Enter Sandman?",
+    "answer": "Metallica"
+  },
+  {
+    "id": "v2-music-4",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rock",
+    "question": "Which band recorded Black Hole Sun?",
+    "answer": "Soundgarden"
+  },
+  {
+    "id": "v2-music-5",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rock",
+    "question": "Which band released Everlong?",
+    "answer": "Foo Fighters"
+  },
+  {
+    "id": "v2-music-6",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rock",
+    "question": "Which band released Freak on a Leash?",
+    "answer": "Korn"
+  },
+  {
+    "id": "v2-music-7",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rap",
+    "question": "Which rapper was also known as Biggie Smalls?",
+    "answer": "The Notorious B.I.G."
+  },
+  {
+    "id": "v2-music-8",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Rap",
+    "question": "Which hip-hop group released C.R.E.A.M.?",
+    "answer": "Wu-Tang Clan"
+  },
+  {
+    "id": "v2-music-9",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Pop",
+    "question": "Which group released Wannabe?",
+    "answer": "Spice Girls"
+  },
+  {
+    "id": "v2-music-10",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Pop",
+    "question": "Which singer released Baby One More Time?",
+    "answer": "Britney Spears"
+  },
+  {
+    "id": "v2-music-11",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Pop",
+    "question": "Which group recorded No Scrubs?",
+    "answer": "TLC"
+  },
+  {
+    "id": "v2-music-12",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Pop",
+    "question": "Which boy band recorded I Want It That Way?",
+    "answer": "Backstreet Boys"
+  },
+  {
+    "id": "v2-music-13",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Country",
+    "question": "Who recorded Man! I Feel Like a Woman!?",
+    "answer": "Shania Twain"
+  },
+  {
+    "id": "v2-music-14",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Country",
+    "question": "Which singer released Chattahoochee?",
+    "answer": "Alan Jackson"
+  },
+  {
+    "id": "v2-music-15",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "1990s / Country",
+    "question": "Who recorded Check Yes or No?",
+    "answer": "George Strait"
+  },
+  {
+    "id": "v2-music-16",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rock",
+    "question": "Which band recorded Numb and In the End?",
+    "answer": "Linkin Park"
+  },
+  {
+    "id": "v2-music-17",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rock",
+    "question": "Which masked metal group had a classic lineup numbered zero through eight?",
+    "answer": "Slipknot"
+  },
+  {
+    "id": "v2-music-18",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rock",
+    "question": "Which band was led by Gerard Way?",
+    "answer": "My Chemical Romance"
+  },
+  {
+    "id": "v2-music-19",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rock",
+    "question": "Which band released The Diary of Jane?",
+    "answer": "Breaking Benjamin"
+  },
+  {
+    "id": "v2-music-20",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rock",
+    "question": "Which band recorded Down with the Sickness?",
+    "answer": "Disturbed"
+  },
+  {
+    "id": "v2-music-21",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rock",
+    "question": "Which band released Bring Me to Life?",
+    "answer": "Evanescence"
+  },
+  {
+    "id": "v2-music-22",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rap",
+    "question": "Who released Lose Yourself?",
+    "answer": "Eminem"
+  },
+  {
+    "id": "v2-music-23",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rap",
+    "question": "Who recorded In Da Club?",
+    "answer": "50 Cent"
+  },
+  {
+    "id": "v2-music-24",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rap",
+    "question": "Which duo released Hey Ya!?",
+    "answer": "Outkast"
+  },
+  {
+    "id": "v2-music-25",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Rap",
+    "question": "Which rapper released Gold Digger featuring Jamie Foxx?",
+    "answer": "Kanye West"
+  },
+  {
+    "id": "v2-music-26",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Pop",
+    "question": "Which singer recorded Since U Been Gone?",
+    "answer": "Kelly Clarkson"
+  },
+  {
+    "id": "v2-music-27",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Pop",
+    "question": "Which singer recorded Poker Face?",
+    "answer": "Lady Gaga"
+  },
+  {
+    "id": "v2-music-28",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Pop",
+    "question": "Which group released Where Is the Love? in 2003?",
+    "answer": "Black Eyed Peas"
+  },
+  {
+    "id": "v2-music-29",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Pop",
+    "question": "Which singer had a hit with Crazy in Love featuring Jay-Z?",
+    "answer": "Beyoncé"
+  },
+  {
+    "id": "v2-music-30",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Country",
+    "question": "Which duo recorded Save a Horse, Ride a Cowboy?",
+    "answer": "Big & Rich"
+  },
+  {
+    "id": "v2-music-31",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Country",
+    "question": "Who recorded Redneck Woman?",
+    "answer": "Gretchen Wilson"
+  },
+  {
+    "id": "v2-music-32",
+    "category": "music",
+    "audience": "adults",
+    "subcategory": "2000s / Country",
+    "question": "Which singer recorded Live Like You Were Dying?",
+    "answer": "Tim McGraw"
+  }
+]
