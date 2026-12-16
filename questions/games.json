@@ -42,8 +42,8 @@
   {
     "id": "v2-games-6",
     "category": "games",
-    "audience": "kids",
-    "subcategory": "Nintendo",
+    "audience": "adults",
+    "subcategory": "1990s / Nintendo",
     "question": "What is the name of Link's fairy companion in Ocarina of Time?",
     "answer": "Navi"
   },
@@ -354,7 +354,7 @@
   {
     "id": "v2-games-45",
     "category": "games",
-    "audience": "shared",
+    "audience": "adults",
     "subcategory": "2010s / Nintendo",
     "question": "Which fighting game series includes Mario, Link and Kirby?",
     "answer": "Super Smash Bros."
@@ -362,7 +362,7 @@
   {
     "id": "v2-games-46",
     "category": "games",
-    "audience": "shared",
+    "audience": "adults",
     "subcategory": "2010s / Nintendo",
     "question": "What is the main kingdom explored in Breath of the Wild?",
     "answer": "Hyrule"
@@ -370,7 +370,7 @@
   {
     "id": "v2-games-47",
     "category": "games",
-    "audience": "shared",
+    "audience": "adults",
     "subcategory": "2010s / PC",
     "question": "Which game features an impostor among crewmates on a spaceship?",
     "answer": "Among Us"
@@ -378,9 +378,209 @@
   {
     "id": "v2-games-48",
     "category": "games",
-    "audience": "shared",
+    "audience": "adults",
     "subcategory": "2010s / Xbox",
     "question": "Which racing game series has a Horizon festival?",
     "answer": "Forza Horizon"
+  },
+  {
+    "id": "v3-games-1",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which power-up gives Mario elephant form in Super Mario Bros. Wonder?",
+    "answer": "Elephant Fruit"
+  },
+  {
+    "id": "v3-games-2",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Nintendo game lets Mario and friends explore the Flower Kingdom?",
+    "answer": "Super Mario Bros. Wonder"
+  },
+  {
+    "id": "v3-games-4",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "In Kirby and the Forgotten Land, what is Kirby's ability to swallow large objects called?",
+    "answer": "Mouthful Mode"
+  },
+  {
+    "id": "v3-games-5",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which small blue companion accompanies Kirby in Kirby and the Forgotten Land?",
+    "answer": "Elfilin"
+  },
+  {
+    "id": "v3-games-6",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "In Animal Crossing: New Horizons, what is the name of the raccoon who organizes your island getaway?",
+    "answer": "Tom Nook"
+  },
+  {
+    "id": "v3-games-7",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "What animal is Isabelle in Animal Crossing: New Horizons?",
+    "answer": "Dog"
+  },
+  {
+    "id": "v3-games-8",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "In Splatoon 3, what type of animal can an Inkling transform into?",
+    "answer": "Squid"
+  },
+  {
+    "id": "v3-games-9",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "In Pokémon Scarlet and Violet, what region do you explore?",
+    "answer": "Paldea"
+  },
+  {
+    "id": "v3-games-10",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Grass-type starter Pokémon in Scarlet and Violet resembles a cat?",
+    "answer": "Sprigatito"
+  },
+  {
+    "id": "v3-games-11",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Fire-type starter in Scarlet and Violet resembles a crocodile?",
+    "answer": "Fuecoco"
+  },
+  {
+    "id": "v3-games-12",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Water-type starter in Scarlet and Violet resembles a duck?",
+    "answer": "Quaxly"
+  },
+  {
+    "id": "v3-games-13",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "What is the name of the special crystal transformation mechanic in Pokémon Scarlet and Violet?",
+    "answer": "Terastallization"
+  },
+  {
+    "id": "v3-games-14",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Pokémon game features Koraidon as its cover Pokémon?",
+    "answer": "Pokémon Scarlet"
+  },
+  {
+    "id": "v3-games-15",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Pokémon game features Miraidon as its cover Pokémon?",
+    "answer": "Pokémon Violet"
+  },
+  {
+    "id": "v3-games-16",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "In Sonic Frontiers, what small creatures does Sonic rescue on the Starfall Islands?",
+    "answer": "Koco"
+  },
+  {
+    "id": "v3-games-17",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "In Sonic Superstars, which pink hedgehog is one of the four main playable heroes?",
+    "answer": "Amy Rose"
+  },
+  {
+    "id": "v3-games-18",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "What two Sonic characters headline Sonic X Shadow Generations?",
+    "answer": "Sonic and Shadow"
+  },
+  {
+    "id": "v3-games-19",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "What giant underground creature was introduced in Minecraft's Wild Update?",
+    "answer": "Warden"
+  },
+  {
+    "id": "v3-games-20",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "What friendly Minecraft creature can be found in lush caves and carried in a bucket?",
+    "answer": "Axolotl"
+  },
+  {
+    "id": "v3-games-21",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "Which Minecraft creature helps collect nearby dropped items for you?",
+    "answer": "Allay"
+  },
+  {
+    "id": "v3-games-22",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "What is the name of the enormous ruined settlement found in Minecraft's Deep Dark biome?",
+    "answer": "Ancient City"
+  },
+  {
+    "id": "v3-games-23",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "What Minecraft tree introduced in the Trails and Tales update has pink leaves?",
+    "answer": "Cherry tree"
+  },
+  {
+    "id": "v3-games-24",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "Which real-world animal was added to Minecraft in the Trails and Tales update and can carry two players?",
+    "answer": "Camel"
+  },
+  {
+    "id": "v3-games-25",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Multi-platform",
+    "question": "What creature hatched from a Sniffer Egg is found in Minecraft's Trails and Tales update?",
+    "answer": "Sniffer"
+  },
+  {
+    "id": "v3-games-legends",
+    "category": "games",
+    "audience": "kids",
+    "subcategory": "2020s / Nintendo",
+    "question": "Which Pokémon game takes place in the ancient region of Hisui?",
+    "answer": "Pokémon Legends: Arceus"
   }
 ]
