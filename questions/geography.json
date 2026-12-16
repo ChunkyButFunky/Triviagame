@@ -1,0 +1,146 @@
+[
+  {
+    "id": "v2-geography-1",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What is the largest ocean on Earth?",
+    "answer": "Pacific Ocean"
+  },
+  {
+    "id": "v2-geography-2",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which continent contains the Sahara Desert?",
+    "answer": "Africa"
+  },
+  {
+    "id": "v2-geography-3",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What is the capital of Japan?",
+    "answer": "Tokyo"
+  },
+  {
+    "id": "v2-geography-4",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What country contains the city of Barcelona?",
+    "answer": "Spain"
+  },
+  {
+    "id": "v2-geography-5",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which country is home to the Great Barrier Reef?",
+    "answer": "Australia"
+  },
+  {
+    "id": "v2-geography-6",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which country is home to the city of Rio de Janeiro?",
+    "answer": "Brazil"
+  },
+  {
+    "id": "v2-geography-7",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which country lies directly south of the United States?",
+    "answer": "Mexico"
+  },
+  {
+    "id": "v2-geography-8",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What is the largest country by land area?",
+    "answer": "Russia"
+  },
+  {
+    "id": "v2-geography-9",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "Which river flows through Egypt?",
+    "answer": "Nile"
+  },
+  {
+    "id": "v2-geography-10",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "World",
+    "question": "What is the largest continent by land area?",
+    "answer": "Asia"
+  },
+  {
+    "id": "v2-geography-11",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which US state is made up of islands in the Pacific?",
+    "answer": "Hawaii"
+  },
+  {
+    "id": "v2-geography-12",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "What is the capital of Illinois?",
+    "answer": "Springfield"
+  },
+  {
+    "id": "v2-geography-13",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which US state is home to the Grand Canyon?",
+    "answer": "Arizona"
+  },
+  {
+    "id": "v2-geography-14",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "What is the largest US state by area?",
+    "answer": "Alaska"
+  },
+  {
+    "id": "v2-geography-15",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which Great Lake is largest by surface area?",
+    "answer": "Lake Superior"
+  },
+  {
+    "id": "v2-geography-16",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "What river forms much of Illinois' western border?",
+    "answer": "Mississippi River"
+  },
+  {
+    "id": "v2-geography-17",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "Which state is nicknamed the Sunshine State?",
+    "answer": "Florida"
+  },
+  {
+    "id": "v2-geography-18",
+    "category": "geography",
+    "audience": "shared",
+    "subcategory": "USA",
+    "question": "In which US state is Mount Rushmore?",
+    "answer": "South Dakota"
+  }
+]
