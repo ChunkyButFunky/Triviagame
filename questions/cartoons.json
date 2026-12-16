@@ -280,22 +280,6 @@
     "answer": "Agent P"
   },
   {
-    "id": "v2-cartoons-36",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Gumball",
-    "question": "What kind of animal is Darwin?",
-    "answer": "Goldfish"
-  },
-  {
-    "id": "v2-cartoons-37",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Gumball",
-    "question": "What is Gumball's little sister called?",
-    "answer": "Anais"
-  },
-  {
     "id": "v2-cartoons-38",
     "category": "cartoons",
     "audience": "kids",
@@ -318,22 +302,6 @@
     "subcategory": "Paw Patrol",
     "question": "Which pup is a Dalmatian firefighter?",
     "answer": "Marshall"
-  },
-  {
-    "id": "v2-cartoons-41",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Miraculous",
-    "question": "What is Ladybug's civilian first name?",
-    "answer": "Marinette"
-  },
-  {
-    "id": "v2-cartoons-42",
-    "category": "cartoons",
-    "audience": "kids",
-    "subcategory": "Miraculous",
-    "question": "What is Cat Noir's civilian first name?",
-    "answer": "Adrien"
   },
   {
     "id": "v2-cartoons-43",
